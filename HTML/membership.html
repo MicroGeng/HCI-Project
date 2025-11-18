@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership</title>
+    <link rel="stylesheet" href="../CSS/membershipS.css">
+    <link rel="shortcut icon" href="../assets/header/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="logo">
+                <img class="img-logo" src="../assets/header/logo.png">
+            </div>
+            <a href="main.html" class="nav-item">
+                <img class="img-header default" src="../assets/header/home.png">
+                <img class="img-header hover" src="../assets/header/home-hover.png">
+                Home
+            </a>
+            <a href="product.html" class="nav-item">
+                <img class="img-header default" src="../assets/header/gift-box.png">
+                <img class="img-header hover" src="../assets/header/gift-box-hover.png">
+                Product
+            </a>
+            <a href="deals.html" class="nav-item">
+                <img class="img-header default" src="../assets/header/deal.png">
+                <img class="img-header hover" src="../assets/header/deal-hover.png">
+                Deals
+            </a>
+            <a href="membership.html" class="nav-item">
+                <img class="img-header default" src="../assets/header/membership.png">
+                <img class="img-header hover" src="../assets/header/membership-hover.png">
+                Membership
+            </a>
+            <a href="about.html" class="nav-item">
+                <img class="img-header default" src="../assets/header/about.png">
+                <img class="img-header hover" src="../assets/header/about-hover.png">
+                About
+            </a>
+        </div>
+    </header>
+
+    <main class="section-container">
+        <section class="main-container">
+            <div class="header-form">
+                <p style="color:white;">Membership</p>
+            </div>
+
+            <div class="membership-container">
+                <form id="membership-form">
+                    <label for="contact">Contact</label>
+                    <input type="text" id="contact" placeholder="Name of Target YourList">
+                    <div class="error" id="contactError"></div>
+
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Username">
+                    <div class="error" id="nameError"></div>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Email">
+                    <div class="error" id="emailError"></div>
+
+                    <label for="password">Password</label>
+                    <div class="password-container">
+                        <input type="password" id="password" placeholder="Password">
+                        <img class="pass-img" id="togglePassword" src="../assets/member content/hidden.png">
+                    </div>
+                    <div class="error" id="passwordError"></div>
+
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob">
+                    <div class="error" id="dobError"></div>
+
+                    <label>Gender</label>
+                    <div class="gender-group">
+                        <div class="gender-select">
+                            <input type="radio" name="gender" value="Male">
+                            <p class="style">Male</p>
+                        </div>
+                        <div class="gender-select">
+                            <input type="radio" name="gender" value="Female">
+                            <p class="style">Female</p>
+                        </div>
+                
+                    </div>
+                    <div class="error" id="genderError"></div>
+
+                    <label>
+                        <input type="checkbox" id="terms"> I agree to the terms and conditions
+                    </label>
+                    <div class="error" id="termsError"></div>
+
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="nama">
+                <p class="teks-footer-top">Copyright</p>
+                <p class="teks-footer">© 2025 Noisecore</p>
+            </div>
+
+            <div class="nama">
+                <p class="teks-footer-top">Maker</p>
+                <p class="teks-footer">David Pratama Chandra</p>
+            </div>
+
+            <div class="nama">
+                <p class="teks-footer-top">Contact</p>
+                <div class="img-top">
+                    <img class="img-footer" src="../assets/home content/instagram.png">
+                    <p class="teks-footer">davidprachan</p>
+                </div>
+                <div class="img-top">
+                    <img class="img-footer" src="../assets/home content/telephone.png">
+                    <p class="teks-footer">+62 007-0011-0010</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../JS/memberJS.js"></script>
+</body>
+</html>
